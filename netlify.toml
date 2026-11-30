@@ -1,0 +1,29 @@
+[build]
+  publish = "public"
+
+# I vecchi indirizzi delle bozze portano alle pagine pubblicate
+[[redirects]]
+  from = "/project/Main.dc.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/project/Copytrading.dc.html"
+  to = "/copytrading"
+  status = 301
+
+[[redirects]]
+  from = "/project/Arbitraggio.dc.html"
+  to = "/arbitraggio"
+  status = 301
+
+[[redirects]]
+  from = "/project/Recensioni.dc.html"
+  to = "/recensioni"
+  status = 301
+
+[[redirects]]
+  from = "/project/Contatti.dc.html"
+  to = "/contatti"
+  status = 301
+
