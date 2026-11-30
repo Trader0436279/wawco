@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>WAW &amp; CO. – Arbitraggio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#121212;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:#EF5350}a:hover{color:#FF8A80}
+.waw-root>*:not(.waw-bg){position:relative;z-index:1}
+.waw-bg{position:absolute;top:0;right:0;bottom:0;left:0;z-index:0;pointer-events:none;overflow:hidden}
+.waw-band{position:absolute;left:0;width:100%;height:260px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.waw-wave{position:absolute;left:0;top:0;width:200%;height:100%;animation:waw-wave 60s linear infinite}
+.waw-l{filter:blur(0.6px)}
+.waw-f{filter:blur(6px)}
+.waw-s2{animation-duration:80s;animation-direction:reverse}
+.waw-s3{animation-duration:100s}
+@keyframes waw-wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.waw-wave{animation:none}}
+</style>
+</helmet>
+<div class="waw-root" style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif; color: #FFFFFF; background: #121212; width: 100%; position: relative">
+<div class="waw-bg" aria-hidden="true"><div class="waw-band" style="top: 5%"><div class="waw-wave waw-l waw-s1"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 120 Q 180 98 360 120 T 720 120 T 1080 120 T 1440 120 T 1800 120 T 2160 120 T 2520 120 T 2880 120" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"></path><path d="M0 140 Q 180 122 360 140 T 720 140 T 1080 140 T 1440 140 T 1800 140 T 2160 140 T 2520 140 T 2880 140" fill="none" stroke="{{accent}}" stroke-opacity="0.38" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 22%"><div class="waw-wave waw-f waw-s2"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 150 Q 180 130 360 150 T 720 150 T 1080 150 T 1440 150 T 1800 150 T 2160 150 T 2520 150 T 2880 150 L2880 260 L0 260 Z" fill="{{accent}}" fill-opacity="0.13"></path></svg></div></div><div class="waw-band" style="top: 40%"><div class="waw-wave waw-l waw-s3"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 110 Q 180 90 360 110 T 720 110 T 1080 110 T 1440 110 T 1800 110 T 2160 110 T 2520 110 T 2880 110" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"></path><path d="M0 135 Q 180 111 360 135 T 720 135 T 1080 135 T 1440 135 T 1800 135 T 2160 135 T 2520 135 T 2880 135" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 58%"><div class="waw-wave waw-f waw-s1"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 140 Q 180 118 360 140 T 720 140 T 1080 140 T 1440 140 T 1800 140 T 2160 140 T 2520 140 T 2880 140 L2880 260 L0 260 Z" fill="#FFFFFF" fill-opacity="0.06"></path></svg></div></div><div class="waw-band" style="top: 75%"><div class="waw-wave waw-l waw-s2"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 125 Q 180 105 360 125 T 720 125 T 1080 125 T 1440 125 T 1800 125 T 2160 125 T 2520 125 T 2880 125" fill="none" stroke="{{accent}}" stroke-opacity="0.32" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 90%"><div class="waw-wave waw-f waw-s3"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 150 Q 180 132 360 150 T 720 150 T 1080 150 T 1440 150 T 1800 150 T 2160 150 T 2520 150 T 2880 150 L2880 260 L0 260 Z" fill="{{accent}}" fill-opacity="0.11"></path></svg></div></div></div>
+
+<header style="border-bottom: 1px solid #2A2A2A; background: rgba(18, 18, 18, 0.72)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="Main.dc.html" style="text-decoration: none; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 28px; letter-spacing: 0.08em">WAW <span style="color: {{accentText}}">&amp;</span> CO.</a>
+<nav aria-label="Navigazione principale" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">
+<a href="Main.dc.html" style="text-decoration: none; color: #B3B3B3">Home</a>
+<a href="Copytrading.dc.html" style="text-decoration: none; color: #B3B3B3">Copytrading</a>
+<a href="Arbitraggio.dc.html" aria-current="page" style="text-decoration: none; color: #FFFFFF">Arbitraggio</a>
+<a href="Recensioni.dc.html" style="text-decoration: none; color: #B3B3B3">Recensioni</a>
+<a href="Contatti.dc.html" style="text-decoration: none; color: #B3B3B3">Contatti</a>
+</nav>
+<a href="Contatti.dc.html" style="text-decoration: none; border: 1px solid {{accent}}; color: {{accentText}}; padding: 12px 22px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Consulenza</a>
+</div>
+</header>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 96px">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">Arbitraggio sugli swap</div>
+<h1 style="margin: 20px 0 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 68px; line-height: 1.04; letter-spacing: -0.03em; font-weight: 600; max-width: 940px">Due posizioni opposte. Il guadagno nasce dai costi di mantenimento.</h1>
+<p style="margin: 28px 0 0; font-size: 19px; line-height: 1.65; color: #B3B3B3; max-width: 700px; font-weight: 300">Apriamo la stessa posizione in direzione opposta su due broker diversi. Il movimento del prezzo si compensa tra i due conti; resta la differenza tra gli swap, cioè i costi o i crediti di mantenimento che i broker applicano ogni notte alle posizioni aperte.</p>
+</section>
+
+<section style="background: rgba(255, 255, 255, 0.025); border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">01 — Come funziona</div>
+<h2 style="margin: 16px 0 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 44px; letter-spacing: -0.02em; font-weight: 600">Una posizione si copre con l'altra.</h2>
+
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 0; margin-top: 56px">
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #2A2A2A; background: #121212; padding: 32px; box-sizing: border-box">
+<div style="font-size: 12px; color: #8C8C8C; letter-spacing: 0.12em; text-transform: uppercase">Broker A</div>
+<div style="font-size: 32px; font-weight: 600; margin-top: 12px">Acquisto</div>
+<div style="border-top: 1px solid #2A2A2A; margin-top: 24px; padding-top: 16px; font-size: 15px; color: #FFFFFF">Swap a favore</div>
+</div>
+<div style="flex: 0 1 220px; min-width: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; gap: 10px">
+<svg width="72" height="24" viewBox="0 0 72 24" aria-hidden="true" fill="none" stroke="#8C8C8C" stroke-width="1.5"><path d="M2 8h66M60 2l8 6-8 6"/><path d="M70 18H4M12 12l-8 6 8 6"/></svg>
+<div style="font-size: 13px; color: #8C8C8C; line-height: 1.5">Il prezzo sale o scende:<br>ciò che un conto perde, l'altro guadagna</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #2A2A2A; background: #121212; padding: 32px; box-sizing: border-box">
+<div style="font-size: 12px; color: #8C8C8C; letter-spacing: 0.12em; text-transform: uppercase">Broker B</div>
+<div style="font-size: 32px; font-weight: 600; margin-top: 12px">Vendita</div>
+<div style="border-top: 1px solid #2A2A2A; margin-top: 24px; padding-top: 16px; font-size: 15px; color: #FFFFFF">Senza swap</div>
+</div>
+</div>
+<div style="border: 1px solid {{accent}}; margin-top: 24px; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<div style="font-size: 17px; font-weight: 500">Differenza tra gli swap = guadagno netto giornaliero</div>
+<div style="font-size: 15px; color: #B3B3B3">al netto di spread e commissioni di apertura</div>
+</div>
+
+<ol style="margin: 56px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+<li style="border-top: 1px solid #2A2A2A; padding-top: 20px">
+<div style="font-size: 14px; color: {{accentText}}">01</div>
+<div style="font-weight: 500; font-size: 18px; margin-top: 10px">Scegliamo strumento e broker</div>
+<div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Cerchiamo uno strumento in cui gli swap dei due broker sono abbastanza diversi da lasciare un saldo positivo.</div>
+</li>
+<li style="border-top: 1px solid #2A2A2A; padding-top: 20px">
+<div style="font-size: 14px; color: {{accentText}}">02</div>
+<div style="font-weight: 500; font-size: 18px; margin-top: 10px">Apriamo le due posizioni</div>
+<div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Stessa dimensione, direzioni opposte, nello stesso momento, su due conti intestati a te.</div>
+</li>
+<li style="border-top: 1px solid #2A2A2A; padding-top: 20px">
+<div style="font-size: 14px; color: {{accentText}}">03</div>
+<div style="font-weight: 500; font-size: 18px; margin-top: 10px">Monitoriamo e ribilanciamo</div>
+<div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Controlliamo il margine su entrambi i conti e spostiamo fondi quando un lato si avvicina al limite.</div>
+</li>
+</ol>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">02 — Capitale</div>
+<h2 style="margin: 16px 0 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 44px; letter-spacing: -0.02em; font-weight: 600">Quanto serve per iniziare.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 48px">
+<div style="border: 1px solid #2A2A2A; background: #161616; padding: 40px">
+<div style="font-size: 12px; color: #8C8C8C; letter-spacing: 0.12em; text-transform: uppercase">Capitale minimo</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 64px; font-weight: 600; letter-spacing: -0.02em; margin-top: 12px">6.000 €</div>
+<div style="font-size: 15px; color: #B3B3B3; margin-top: 12px; line-height: 1.6; font-weight: 300">Diviso tra i due broker. È la soglia sotto la quale il margine disponibile su ciascun conto diventa troppo stretto.</div>
+</div>
+<div style="border: 1px solid {{accent}}; background: #161616; padding: 40px">
+<div style="font-size: 12px; color: {{accentText}}; letter-spacing: 0.12em; text-transform: uppercase">Capitale consigliato</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 64px; font-weight: 600; letter-spacing: -0.02em; margin-top: 12px">10.000 €</div>
+<div style="font-size: 15px; color: #B3B3B3; margin-top: 12px; line-height: 1.6; font-weight: 300">Più margine su ogni conto significa più spazio per assorbire movimenti forti senza che una delle due posizioni venga chiusa.</div>
+</div>
+</div>
+</section>
+
+<section style="background: rgba(255, 255, 255, 0.025); border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">03 — Risultati</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 88px; font-weight: 600; letter-spacing: -0.03em; line-height: 1; margin-top: 24px">10–15%</div>
+<div style="font-size: 17px; color: #B3B3B3; margin-top: 14px; font-weight: 300">rendimento mensile storico, da giugno 2026</div>
+<a href="Contatti.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; font-size: 14px">Richiedi la dashboard dedicata →</a>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #2A2A2A; border: 1px solid #2A2A2A; align-self: flex-start">
+<div style="background: #161616; padding: 28px"><div style="font-size: 26px">6 mesi</div><div style="font-size: 12px; color: #8C8C8C; margin-top: 8px; letter-spacing: 0.06em; text-transform: uppercase">Periodo misurato</div></div>
+<div style="background: #161616; padding: 28px"><div style="font-size: 26px">+1%</div><div style="font-size: 12px; color: #8C8C8C; margin-top: 8px; letter-spacing: 0.06em; text-transform: uppercase">Perdita massima</div></div>
+<div style="background: #161616; padding: 24px 28px; grid-column: 1 / -1; font-size: 13px; color: #8C8C8C; line-height: 1.6">Risultato passato, non garantito. Il rendimento dipende dagli swap applicati dai broker, che possono cambiare in qualsiasi momento.</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">04 — Rischi</div>
+<h2 style="margin: 16px 0 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 44px; letter-spacing: -0.02em; font-weight: 600">Cosa può andare storto.</h2>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.65; color: #B3B3B3; max-width: 680px; font-weight: 300">Le due posizioni si compensano solo sulla carta: stanno su conti separati, e ogni conto ha il proprio margine.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 48px">
+<div style="border-top: 1px solid {{accent}}; padding-top: 20px"><div style="font-weight: 500; font-size: 17px">Chiusura forzata di un lato</div><div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Con un movimento forte, il conto in perdita può finire in margin call e venire chiuso, mentre il guadagno resta sull'altro broker. La copertura salta e la perdita è reale.</div></div>
+<div style="border-top: 1px solid {{accent}}; padding-top: 20px"><div style="font-weight: 500; font-size: 17px">Swap che cambiano</div><div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">I broker aggiornano gli swap liberamente. La differenza può ridursi, azzerarsi o diventare negativa.</div></div>
+<div style="border-top: 1px solid {{accent}}; padding-top: 20px"><div style="font-weight: 500; font-size: 17px">Condizioni dei broker</div><div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Alcuni broker vietano questa operatività nei propri termini e possono annullare i profitti o chiudere il conto. Va verificato broker per broker.</div></div>
+<div style="border-top: 1px solid {{accent}}; padding-top: 20px"><div style="font-weight: 500; font-size: 17px">Gap e controparte</div><div style="font-size: 15px; color: #B3B3B3; margin-top: 8px; line-height: 1.6; font-weight: 300">Aperture del lunedì, notizie e slippage colpiscono i due conti in modo diverso; un broker può bloccare i prelievi o fallire.</div></div>
+</div>
+</section>
+
+<section style="background: rgba(255, 255, 255, 0.025); border-top: 1px solid #2A2A2A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+<h2 style="margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 44px; letter-spacing: -0.02em; font-weight: 600; max-width: 640px">Vuoi capire se fa per te?</h2>
+<a href="Contatti.dc.html" style="text-decoration: none; background: {{accent}}; color: {{btnText}}; padding: 16px 28px; border-radius: 2px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Prenota una consulenza</a>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,440px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C62828","options":["#C62828","#B71C1C","#FFFFFF"]},"$preview":{"width":1440,"height":3600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? '#C62828';
+    return {
+      accent,
+      accentText: accent === '#FFFFFF' ? '#FFFFFF' : '#EF5350',
+      btnText: accent === '#FFFFFF' ? '#121212' : '#FFFFFF'
+    };
+  }
+}
+</script>
+</body>
+</html>

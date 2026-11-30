@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>WAW &amp; CO. – Recensioni</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#121212;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:#EF5350}a:hover{color:#FF8A80}
+.waw-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.waw-track{display:flex;gap:24px;width:max-content;animation:waw-scroll 140s linear infinite}
+.waw-track.waw-rev{animation-direction:reverse;animation-duration:160s}
+.waw-track.waw-slow{animation-duration:180s}
+.waw-row:hover .waw-track{animation-play-state:paused}
+@keyframes waw-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.waw-track{animation:none}.waw-row{overflow-x:auto}}
+.waw-root>*:not(.waw-bg){position:relative;z-index:1}
+.waw-bg{position:absolute;top:0;right:0;bottom:0;left:0;z-index:0;pointer-events:none;overflow:hidden}
+.waw-band{position:absolute;left:0;width:100%;height:260px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.waw-wave{position:absolute;left:0;top:0;width:200%;height:100%;animation:waw-wave 60s linear infinite}
+.waw-l{filter:blur(0.6px)}
+.waw-f{filter:blur(6px)}
+.waw-s2{animation-duration:80s;animation-direction:reverse}
+.waw-s3{animation-duration:100s}
+@keyframes waw-wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.waw-wave{animation:none}}
+</style>
+</helmet>
+<div class="waw-root" style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif; color: #FFFFFF; background: #121212; width: 100%; position: relative">
+<div class="waw-bg" aria-hidden="true"><div class="waw-band" style="top: 5%"><div class="waw-wave waw-l waw-s1"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 120 Q 180 98 360 120 T 720 120 T 1080 120 T 1440 120 T 1800 120 T 2160 120 T 2520 120 T 2880 120" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"></path><path d="M0 140 Q 180 122 360 140 T 720 140 T 1080 140 T 1440 140 T 1800 140 T 2160 140 T 2520 140 T 2880 140" fill="none" stroke="{{accent}}" stroke-opacity="0.38" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 22%"><div class="waw-wave waw-f waw-s2"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 150 Q 180 130 360 150 T 720 150 T 1080 150 T 1440 150 T 1800 150 T 2160 150 T 2520 150 T 2880 150 L2880 260 L0 260 Z" fill="{{accent}}" fill-opacity="0.13"></path></svg></div></div><div class="waw-band" style="top: 40%"><div class="waw-wave waw-l waw-s3"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 110 Q 180 90 360 110 T 720 110 T 1080 110 T 1440 110 T 1800 110 T 2160 110 T 2520 110 T 2880 110" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"></path><path d="M0 135 Q 180 111 360 135 T 720 135 T 1080 135 T 1440 135 T 1800 135 T 2160 135 T 2520 135 T 2880 135" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 58%"><div class="waw-wave waw-f waw-s1"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 140 Q 180 118 360 140 T 720 140 T 1080 140 T 1440 140 T 1800 140 T 2160 140 T 2520 140 T 2880 140 L2880 260 L0 260 Z" fill="#FFFFFF" fill-opacity="0.06"></path></svg></div></div><div class="waw-band" style="top: 75%"><div class="waw-wave waw-l waw-s2"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 125 Q 180 105 360 125 T 720 125 T 1080 125 T 1440 125 T 1800 125 T 2160 125 T 2520 125 T 2880 125" fill="none" stroke="{{accent}}" stroke-opacity="0.32" stroke-width="1.5"></path></svg></div></div><div class="waw-band" style="top: 90%"><div class="waw-wave waw-f waw-s3"><svg viewBox="0 0 2880 260" preserveAspectRatio="none" width="100%" height="100%"><path d="M0 150 Q 180 132 360 150 T 720 150 T 1080 150 T 1440 150 T 1800 150 T 2160 150 T 2520 150 T 2880 150 L2880 260 L0 260 Z" fill="{{accent}}" fill-opacity="0.11"></path></svg></div></div></div>
+
+<header style="border-bottom: 1px solid #2A2A2A; background: rgba(18, 18, 18, 0.72)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="Main.dc.html" style="text-decoration: none; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 28px; letter-spacing: 0.08em">WAW <span style="color: {{accentText}}">&amp;</span> CO.</a>
+<nav aria-label="Navigazione principale" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">
+<a href="Main.dc.html" style="text-decoration: none; color: #B3B3B3">Home</a>
+<a href="Copytrading.dc.html" style="text-decoration: none; color: #B3B3B3">Copytrading</a>
+<a href="Arbitraggio.dc.html" style="text-decoration: none; color: #B3B3B3">Arbitraggio</a>
+<a href="Recensioni.dc.html" aria-current="page" style="text-decoration: none; color: #FFFFFF">Recensioni</a>
+<a href="Contatti.dc.html" style="text-decoration: none; color: #B3B3B3">Contatti</a>
+</nav>
+<a href="Contatti.dc.html" style="text-decoration: none; border: 1px solid {{accent}}; color: {{accentText}}; padding: 12px 22px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Consulenza</a>
+</div>
+</header>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 64px; text-align: center">
+<div style="font-size: 13px; color: {{accentText}}; letter-spacing: 0.18em; text-transform: uppercase">Recensioni</div>
+<h1 style="margin: 20px auto 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 68px; line-height: 1.04; letter-spacing: -0.03em; font-weight: 600; max-width: 860px">Alcune recensioni dei nostri clienti.</h1>
+<p style="margin: 20px auto 0; font-size: 15px; line-height: 1.6; color: #8C8C8C; max-width: 560px">Le recensioni di alcuni degli oltre 1.000 clienti soddisfatti che utilizzano i nostri servizi.</p>
+</section>
+
+<section aria-label="Recensioni dei clienti" style="padding: 0 0 112px; display: flex; flex-direction: column; gap: 24px">
+<div class="waw-row">
+<div class="waw-track">
+<sc-for list="{{rowA}}" as="r" hint-placeholder-count="6">
+<figure aria-hidden="{{r.dup}}" style="margin: 0; width: 380px; flex-shrink: 0; box-sizing: border-box; border: 1px solid #2A2A2A; background: #161616; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<div style="font-size: 44px; line-height: 0.6; color: {{accentText}}; font-family: Georgia, serif" aria-hidden="true">“</div>
+<div role="img" aria-label="{{r.ratingLabel}}" style="display: flex; gap: 3px"><sc-for list="{{r.stars}}" as="st" hint-placeholder-count="5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="{{st.fill}}"></path></svg></sc-for></div>
+</div>
+<blockquote style="margin: 0; font-size: 16px; line-height: 1.65; color: #FFFFFF; font-weight: 300; min-height: 104px">{{r.text}}</blockquote>
+<figcaption style="border-top: 1px solid #2A2A2A; padding-top: 16px">
+<div style="font-weight: 500; font-size: 15px">{{r.name}}</div>
+<div style="font-size: 13px; color: #8C8C8C; margin-top: 4px">{{r.meta}}</div>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</div>
+<div class="waw-row">
+<div class="waw-track waw-rev">
+<sc-for list="{{rowB}}" as="r" hint-placeholder-count="6">
+<figure aria-hidden="{{r.dup}}" style="margin: 0; width: 380px; flex-shrink: 0; box-sizing: border-box; border: 1px solid #2A2A2A; background: #161616; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<div style="font-size: 44px; line-height: 0.6; color: {{accentText}}; font-family: Georgia, serif" aria-hidden="true">“</div>
+<div role="img" aria-label="{{r.ratingLabel}}" style="display: flex; gap: 3px"><sc-for list="{{r.stars}}" as="st" hint-placeholder-count="5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="{{st.fill}}"></path></svg></sc-for></div>
+</div>
+<blockquote style="margin: 0; font-size: 16px; line-height: 1.65; color: #FFFFFF; font-weight: 300; min-height: 104px">{{r.text}}</blockquote>
+<figcaption style="border-top: 1px solid #2A2A2A; padding-top: 16px">
+<div style="font-weight: 500; font-size: 15px">{{r.name}}</div>
+<div style="font-size: 13px; color: #8C8C8C; margin-top: 4px">{{r.meta}}</div>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</div>
+<div class="waw-row">
+<div class="waw-track waw-slow">
+<sc-for list="{{rowC}}" as="r" hint-placeholder-count="6">
+<figure aria-hidden="{{r.dup}}" style="margin: 0; width: 380px; flex-shrink: 0; box-sizing: border-box; border: 1px solid #2A2A2A; background: #161616; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<div style="font-size: 44px; line-height: 0.6; color: {{accentText}}; font-family: Georgia, serif" aria-hidden="true">“</div>
+<div role="img" aria-label="{{r.ratingLabel}}" style="display: flex; gap: 3px"><sc-for list="{{r.stars}}" as="st" hint-placeholder-count="5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="{{st.fill}}"></path></svg></sc-for></div>
+</div>
+<blockquote style="margin: 0; font-size: 16px; line-height: 1.65; color: #FFFFFF; font-weight: 300; min-height: 104px">{{r.text}}</blockquote>
+<figcaption style="border-top: 1px solid #2A2A2A; padding-top: 16px">
+<div style="font-weight: 500; font-size: 15px">{{r.name}}</div>
+<div style="font-size: 13px; color: #8C8C8C; margin-top: 4px">{{r.meta}}</div>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</div>
+<p style="margin: 24px auto 0; font-size: 13px; color: #8C8C8C; text-align: center; max-width: 640px; padding: 0 24px; line-height: 1.6">Recensioni di esempio a scopo dimostrativo.</p>
+</section>
+
+<dc-import name="Footer" hint-size="100%,440px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C62828","options":["#C62828","#B71C1C","#FFFFFF"]},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? '#C62828';
+    // Recensioni DI ESEMPIO per la bozza: sostituire con recensioni reali prima di qualsiasi pubblicazione
+    const reviews = [{"name": "Marco B.", "text": "Seguo Sniper da qualche mese, tutto chiaro e trasparente. Mi piace poter controllare lo storico su Myfxbook quando voglio.", "rating": "5/5", "meta": "Sniper · settembre 2026"}, {"name": "Giulia R.", "text": "Sto guadagnando e mi trovo da dio. Professionali dall'inizio alla fine.", "rating": "5/5", "meta": "Millennium · ottobre 2026"}, {"name": "Luca F.", "text": "Supporto sempre veloce su WhatsApp, rispondono anche la sera.", "rating": "5/5", "meta": "Millennium · agosto 2026"}, {"name": "Francesca M.", "text": "Ho iniziato con poco per provare. Qualche mese meno bello c'è stato, ma me l'avevano detto chiaro.", "rating": "4/5", "meta": "Sniper · ottobre 2026"}, {"name": "Alessandro T.", "text": "Finalmente qualcuno che ti fa vedere anche i mesi negativi e non solo screenshot di profitti.", "rating": "5/5", "meta": "Millennium · luglio 2026"}, {"name": "Sara C.", "text": "Ho provato Flip con una parte piccola del capitale. Montagne russe, ma per ora sono in positivo e mi diverto.", "rating": "4/5", "meta": "Flip · settembre 2026"}, {"name": "Davide P.", "text": "Arbitraggio interessante e spiegato bene. Il capitale minimo per me è un po' alto.", "rating": "4/5", "meta": "Arbitraggio · settembre 2026"}, {"name": "Chiara L.", "text": "Report mensile chiarissimo, so sempre dove sono i miei soldi.", "rating": "5/5", "meta": "Sniper · ottobre 2026"}, {"name": "Matteo G.", "text": "Ragazzi preparati. Unico appunto: la piattaforma del broker all'inizio è un po' macchinosa.", "rating": "4/5", "meta": "Millennium · agosto 2026"}, {"name": "Elena V.", "text": "Mi piace che i fondi restino sul mio conto, mi fa stare più tranquilla.", "rating": "5/5", "meta": "Sniper · ottobre 2026"}, {"name": "Simone D.", "text": "Seguo Millennium, alti e bassi ci sono stati ma nel complesso sono soddisfatto.", "rating": "4/5", "meta": "Millennium · luglio 2026"}, {"name": "Martina S.", "text": "Ne ho provati tanti, sono gli unici seri che ho trovato. Contentissima.", "rating": "5/5", "meta": "Sniper · settembre 2026"}, {"name": "Andrea N.", "text": "Flip non è per tutti, però se sai a cosa vai incontro è una bomba. Molto soddisfatto.", "rating": "5/5", "meta": "Flip · settembre 2026"}, {"name": "Valentina O.", "text": "Ho fatto mille domande e nessuno mi ha mai messo fretta.", "rating": "5/5", "meta": "Millennium · ottobre 2026"}, {"name": "Federico A.", "text": "Conto collegato in dieci minuti, semplice.", "rating": "4/5", "meta": "Sniper · agosto 2026"}, {"name": "Sofia E.", "text": "Me li ha consigliati un amico, confermo tutto quello che diceva.", "rating": "5/5", "meta": "Millennium · ottobre 2026"}, {"name": "Riccardo Z.", "text": "Ottimo servizio. Qualche avviso in più quando il mercato si muove tanto non guasterebbe.", "rating": "4/5", "meta": "Flip · luglio 2026"}, {"name": "Alessia B.", "text": "Sto guadagnando con costanza, mi trovo benissimo. Seri e professionali.", "rating": "5/5", "meta": "Arbitraggio · settembre 2026"}, {"name": "Giorgio M.", "text": "Professionali e disponibili, anche al telefono.", "rating": "5/5", "meta": "Arbitraggio · settembre 2026"}, {"name": "Laura P.", "text": "Partita con Sniper, mi trovo bene. Sto pensando di aumentare un po' il capitale.", "rating": "5/5", "meta": "Sniper · ottobre 2026"}, {"name": "Stefano R.", "text": "Avevo provato altri servizi di copytrading, qui c'è molta più trasparenza.", "rating": "5/5", "meta": "Millennium · agosto 2026"}, {"name": "Ilaria F.", "text": "Tutto ok, risposte rapide e nessun costo nascosto.", "rating": "4/5", "meta": "Sniper · ottobre 2026"}, {"name": "Nicola C.", "text": "Puoi fermare la copia quando vuoi, senza vincoli. Comodo.", "rating": "5/5", "meta": "Millennium · luglio 2026"}, {"name": "Elisa T.", "text": "Dopo tante fregature finalmente gente seria. Mi trovo da dio.", "rating": "5/5", "meta": "Millennium · settembre 2026"}, {"name": "Paolo G.", "text": "Arbitraggio partito da un paio di mesi, per ora tutto come mi avevano spiegato.", "rating": "4/5", "meta": "Arbitraggio · settembre 2026"}, {"name": "Roberta L.", "text": "Pazienti con chi come me non ne sapeva niente.", "rating": "5/5", "meta": "Sniper · ottobre 2026"}, {"name": "Fabio S.", "text": "Su Flip mi hanno detto chiaramente quanto potevo perdere, non solo quanto potevo guadagnare. Seri.", "rating": "5/5", "meta": "Flip · agosto 2026"}, {"name": "Anna D.", "text": "Il mese scorso è andato peggio del solito, ma mi hanno spiegato subito il perché.", "rating": "4/5", "meta": "Millennium · ottobre 2026"}, {"name": "Gabriele V.", "text": "Report puntuali e strumenti chiari. Consigliato.", "rating": "5/5", "meta": "Sniper · luglio 2026"}, {"name": "Silvia M.", "text": "Nessuna pressione per investire di più, mi piace l'approccio.", "rating": "5/5", "meta": "Millennium · settembre 2026"}, {"name": "Emanuele R.", "text": "Servizio valido. Il minimo per l'arbitraggio però non è per tutti.", "rating": "4/5", "meta": "Arbitraggio · settembre 2026"}, {"name": "Camilla B.", "text": "Contenta, sto guadagnando e dietro ci sono persone vere, non un call center.", "rating": "5/5", "meta": "Flip · ottobre 2026"}, {"name": "Daniele F.", "text": "Ho iniziato con la strategia più tranquilla e per ora mi va benissimo così.", "rating": "5/5", "meta": "Sniper · agosto 2026"}, {"name": "Beatrice N.", "text": "Professionali, puntuali, sempre presenti. Gli unici seri del settore per me.", "rating": "5/5", "meta": "Arbitraggio · ottobre 2026"}, {"name": "Lorenzo P.", "text": "Seri e puntuali, niente da dire.", "rating": "4/5", "meta": "Sniper · luglio 2026"}, {"name": "Giada C.", "text": "Mi trovo bene, li ho già consigliati a mio fratello.", "rating": "5/5", "meta": "Millennium · settembre 2026"}];
+    const starColor = accent === '#FFFFFF' ? '#FFFFFF' : '#EF5350';
+    reviews.forEach((r) => {
+      const n = parseInt(r.rating, 10) || 5;
+      r.stars = [0, 1, 2, 3, 4].map((i) => ({ fill: i < n ? starColor : '#3A3A3A' }));
+      r.ratingLabel = 'Voto ' + n + ' su 5';
+    });
+    const row = (list) => list.map((r) => ({ ...r, dup: 'false' })).concat(list.map((r) => ({ ...r, dup: 'true' })));
+    return {
+      accent,
+      accentText: accent === '#FFFFFF' ? '#FFFFFF' : '#EF5350',
+      rowA: row(reviews.slice(0, 12)),
+      rowB: row(reviews.slice(12, 24)),
+      rowC: row(reviews.slice(24, 36))
+    };
+  }
+}
+</script>
+</body>
+</html>
