@@ -110,20 +110,19 @@ class Component extends DCLogic {
     const mk = (n) => [0, 1, 2, 3, 4].map((i) => ({
       style: 'display:block;width:6px;height:' + (10 + i * 5) + 'px;background:' + (i < n ? '#FFFFFF' : '#333333')
     }));
-    const st = (g, m, dd, w, h, c) => [
+    const st = (g, m, dd, c) => [
       { label: 'Guadagno totale', value: g }, { label: 'Rendimento medio mensile', value: m },
-      { label: 'Drawdown massimo', value: dd }, { label: 'Mese peggiore', value: w },
-      { label: 'Storico', value: h }, { label: 'Capitale minimo', value: c }
+      { label: 'Drawdown massimo', value: dd }, { label: 'Capitale minimo', value: c }
     ];
-    const ph = st('[X]%', '[X]%', '−[X]%', '−[X]%', '[X] mesi', '€ [X]');
+    const ph = st('[X]%', '[X]%', '−[X]%', '€ [X]');
     return {
       accent,
       accentText: accent === '#FFFFFF' ? '#FFFFFF' : '#EF5350',
       btnText: accent === '#FFFFFF' ? '#121212' : '#FFFFFF',
       strategies: [
-        { name: 'Millennium', tag: 'Rischio basso', tagColor: '#B3B3B3', border: '#2A2A2A', bars: mk(1), meterLabel: 'Rischio 1 su 5', linkLabel: 'Vedi lo storico su Myfxbook →', link: 'https://www.myfxbook.com/members/Stetrading897/1milion/12293004', stats: st('+417,34%', '+3,24%', '−25,54%', '−[X]%', '[X] mesi', '€ [X]'), source: 'Fonte: Myfxbook, dati aggiornati al 3 novembre 2026',
+        { name: 'Millennium', tag: 'Rischio basso', tagColor: '#B3B3B3', border: '#2A2A2A', bars: mk(1), meterLabel: 'Rischio 1 su 5', linkLabel: 'Vedi lo storico su Myfxbook →', link: 'https://www.myfxbook.com/members/Stetrading897/1milion/12293004', stats: st('+417,34%', '+3,24%', '−25,54%', '500 €'), source: 'Dati aggiornati in tempo reale su Myfxbook',
           desc: 'Strategia a rischio basso su [strumenti]. Crescita graduale del capitale con esposizione contenuta e poche posizioni aperte insieme.' },
-        { name: 'Sniper', tag: 'Rischio basso', tagColor: '#B3B3B3', border: '#2A2A2A', bars: mk(1), meterLabel: 'Rischio 1 su 5', linkLabel: 'Vedi lo storico su Myfxbook →', link: 'https://www.myfxbook.com/members/cecchinoste/cecchino-social/12045185', stats: st('+69,06%', '+6,26%', '−19,13%', '−[X]%', '[X] mesi', '€ [X]'), source: 'Fonte: Myfxbook, dati aggiornati all\'8 novembre 2026',
+        { name: 'Sniper', tag: 'Rischio basso', tagColor: '#B3B3B3', border: '#2A2A2A', bars: mk(1), meterLabel: 'Rischio 1 su 5', linkLabel: 'Vedi lo storico su Myfxbook →', link: 'https://www.myfxbook.com/members/cecchinoste/cecchino-social/12045185', stats: st('+69,06%', '+6,26%', '−19,13%', '1.000 €'), source: 'Dati aggiornati in tempo reale su Myfxbook',
           desc: 'Strategia a rischio basso su [strumenti]. Poche entrate, selezionate con precisione: aspetta il momento giusto invece di stare sempre a mercato.' },
         { name: 'Flip', tag: 'Rischio alto', tagColor: '#EF5350', border: '#5A2020', bars: mk(5), meterLabel: 'Rischio 5 su 5', linkLabel: 'Chiedi informazioni su Flip →', link: 'Contatti.dc.html',
           stats: [{ label: 'Capitale minimo', value: '300 €' }, { label: 'Obiettivo', value: '10.000 €' }],
