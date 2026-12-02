@@ -21,6 +21,15 @@ a{color:#EF5350}a:hover{color:#FF8A80}
 .waw-s3{animation-duration:100s}
 @keyframes waw-wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.waw-wave{animation:none}}
+.waw-root>header{z-index:10!important}
+.waw-menu{display:none;position:relative}
+.waw-menu>summary{list-style:none;cursor:pointer}
+.waw-menu nav{gap:0!important}
+.waw-menu>summary::-webkit-details-marker{display:none}
+.waw-menu .waw-ic-close{display:none}
+.waw-menu[open] .waw-ic-close{display:block}
+.waw-menu[open] .waw-ic-open{display:none}
+@media (max-width:760px){.waw-nav-desktop,.waw-cta-desktop{display:none!important}.waw-menu{display:block}}
 
 html{scroll-behavior:smooth}
 *{box-sizing:border-box}
@@ -42,14 +51,28 @@ img,svg{max-width:100%}
 <header style="border-bottom: 1px solid #2A2A2A; background: rgba(18, 18, 18, 0.72)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="/" style="text-decoration: none; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 28px; letter-spacing: 0.08em">WAW <span style="color: #EF5350">&amp;</span> CO.</a>
-<nav aria-label="Navigazione principale" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">
+<nav class="waw-nav-desktop" aria-label="Navigazione principale" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">
 <a href="/" style="text-decoration: none; color: #B3B3B3">Home</a>
 <a href="/copytrading" style="text-decoration: none; color: #B3B3B3">Copytrading</a>
 <a href="/arbitraggio" aria-current="page" style="text-decoration: none; color: #FFFFFF">Arbitraggio</a>
 <a href="/recensioni" style="text-decoration: none; color: #B3B3B3">Recensioni</a>
 <a href="/contatti" style="text-decoration: none; color: #B3B3B3">Contatti</a>
 </nav>
-<a href="/contatti" style="text-decoration: none; border: 1px solid #C62828; color: #EF5350; padding: 12px 22px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Consulenza</a>
+<a class="waw-cta-desktop" href="/contatti" style="text-decoration: none; border: 1px solid #C62828; color: #EF5350; padding: 12px 22px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Consulenza</a>
+<details class="waw-menu">
+<summary aria-label="Menu" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #3A3A3A; border-radius: 2px; color: #FFFFFF">
+<svg class="waw-ic-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg class="waw-ic-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</summary>
+<nav aria-label="Menu mobile" style="position: absolute; right: 0; top: 60px; width: 260px; max-width: 86vw; background: #161616; border: 1px solid #2A2A2A; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5); padding: 8px 0; display: flex; flex-direction: column; gap: 0">
+<a href="/" style="text-decoration: none; color: #B3B3B3; border-left: 2px solid transparent; padding: 12px 16px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Home</a>
+<a href="/copytrading" style="text-decoration: none; color: #B3B3B3; border-left: 2px solid transparent; padding: 12px 16px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Copytrading</a>
+<a href="/arbitraggio" aria-current="page" style="text-decoration: none; color: #FFFFFF; border-left: 2px solid #C62828; padding: 12px 16px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Arbitraggio</a>
+<a href="/recensioni" style="text-decoration: none; color: #B3B3B3; border-left: 2px solid transparent; padding: 12px 16px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Recensioni</a>
+<a href="/contatti" style="text-decoration: none; color: #B3B3B3; border-left: 2px solid transparent; padding: 12px 16px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Contatti</a>
+<div style="padding: 12px 16px 8px"><a href="/contatti" style="text-decoration: none; background: #C62828; color: #FFFFFF; padding: 14px 20px; border-radius: 2px; font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Consulenza</a></div>
+</nav>
+</details>
 </div>
 </header>
 
